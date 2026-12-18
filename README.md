@@ -1,54 +1,73 @@
-<h1 align="center">Hi dear <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" width="30px">, I'm Paula Correa</h1>
-<h3 align="center">A Web and Mobile Developer focused on React</h3>
+<h1 align="center">Hi, I'm Paula Correa :)</h1>
+<p align="center">Front-end and mobile developer · <a href="#em-português">versão em português</a></p>
 
+I build web and mobile applications, mostly with React and TypeScript. I have a postgraduate degree in full stack development and knowledge of UX/UI and AI.
 
-- 👨‍💻 All of my projects are available at [https://github.com/Oppadayo](https://github.com/Oppadayo)
+## Projects
 
-- ▶️ I regulary post videos on [https://www.youtube.com/channel/UC8wNat6aGfyfr6FM_iUxPTw](https://www.youtube.com/channel/UC8wNat6aGfyfr6FM_iUxPTw)
+**[Sintonia](https://sintoniamusicapp.netlify.app/)**: desktop player for the YouTube Music catalog: search, albums, lyrics, queue and your account's playlists, with the music still playing after you close the window.
 
-- 💬 Ask me about **JavaScript, HTML, CSS, React**
+**[Brasilis.gg](https://brasilisgg.netlify.app/)**: tier list, builds, skill order and matchups for the 20 Legends of BRASILIS, the Brazilian folklore MOBA.
 
-- 📫 How to reach me **paula.correapcs@gmail.com**
+**[Estimate Lab](https://estimatelab.netlify.app/)**: real-time Planning Poker for agile teams. Create a room, invite the team and vote together, no sign-up.
 
-- ⚡ Fun fact **Panda's eye 🐼**
+My portfolio's code is in [Oppadayo/portfolio](https://github.com/Oppadayo/portfolio).
 
-## 🛠️ Skills
+## What I work with
 
-### Languages
+**Front-end**
 
-![typescript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![javascript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-### Front-End Development
+**Mobile**
 
-![next](https://img.shields.io/badge/Next-000000?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
-![react](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![react-native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![react-router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![tailwind-css](https://img.shields.io/badge/tailwind_css-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![html](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![css](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
 
-### Backend as a Service (BaaS)
+**Full stack**
 
-![heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
-![netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-### Design Tools
+**UX/UI**
 
-![adobe-xd](https://img.shields.io/badge/adobe_xd-470137?style=for-the-badge&logo=adobe-xd&logoColor=white)
-![figma](https://img.shields.io/badge/figma-000000?style=for-the-badge&logo=figma&logoColor=white)
-![canva](https://img.shields.io/badge/canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=white)
-![illustrator](https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-000000?style=flat-square&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
+![Adobe XD](https://img.shields.io/badge/Adobe_XD-470137?style=flat-square&logo=adobexd&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
+![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white)
 
+**AI**: I use Claude and ChatGPT to prototype and improve my projects.
 
-## 🔗 Links
+**Tools**: Git, GitHub, Netlify.
 
-[![portfolio](https://img.shields.io/badge/Portfolio-5340ff?style=for-the-badge&logo=Google-chrome&logoColor=white)](https://astonishing-yeot-a871f7.netlify.app)
-[![linked-in](https://img.shields.io/badge/Linked_In-0077B5?style=for-the-badge&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/paula-correa-a4b13020a/)
-[![github](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/Oppadayo)
-[![gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=Gmail&logoColor=white)](mailto:paula.correapcs@gmail.com)
-[![instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/pclhama/)
-[![youtube](https://img.shields.io/badge/Youtube-FF0000?style=for-the-badge&logo=Youtube&logoColor=white)](https://www.youtube.com/channel/UC8wNat6aGfyfr6FM_iUxPTw)
+## Contact
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:paula.correapcs@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paula-correa-a4b13020a/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/pclhama/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC8wNat6aGfyfr6FM_iUxPTw)
+
+Fun fact: panda's eye 🐼
+
+---
+
+## Em português
+
+Oi, eu sou a Paula Correa, desenvolvedora front-end e mobile. Desenvolvo aplicações web e mobile, principalmente com React e TypeScript. Tenho pós-graduação em desenvolvimento full stack e conhecimento em UX/UI e IA.
+
+**Projetos no ar**
+
+- **[Sintonia](https://sintoniamusicapp.netlify.app/)**: player de desktop para o catálogo do YouTube Music, com busca, álbuns, letras, fila e as playlists da sua conta.
+- **[Brasilis.gg](https://brasilisgg.netlify.app/)**: tier list, builds, ordem de habilidades e matchups das 20 Lendas do BRASILIS, o MOBA do folclore brasileiro.
+- **[Estimate Lab](https://estimatelab.netlify.app/)**: Planning Poker em tempo real para times ágeis, sem cadastro.
+
+Uso Claude e ChatGPT para prototipar e melhorar meus projetos. Para falar comigo, mande um e-mail para **paula.correapcs@gmail.com**.
